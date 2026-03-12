@@ -38,13 +38,10 @@ fun Application.configureMonitoring() {
         get("/test-with-context") {
             log.info("context call - {}", Context.current())
             withContext(Dispatchers.IO) {
-                val span = openTelemetry.getTracer("test").spanBuilder("test with context").startSpan()
-                span.makeCurrent().use {
-                    delay(50.milliseconds)
-                }
-                span.end()
-                log.info("context after - {}", Context.current())
+                delay(50.milliseconds)
+                log.info("context during - {}", Context.current())
             }
+            log.info("context after - {}", Context.current())
             call.respondText("Hello World!")
         }
 

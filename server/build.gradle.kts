@@ -31,8 +31,9 @@ dependencies {
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit:$kotlin_version")
     implementation("io.ktor:ktor-client-core")
     implementation("io.ktor:ktor-client-cio")
-    implementation("io.opentelemetry:opentelemetry-sdk-extension-autoconfigure:1.59.0")
+    implementation("io.opentelemetry:opentelemetry-sdk-extension-autoconfigure:1.60.1")
     implementation("io.opentelemetry.semconv:opentelemetry-semconv:1.40.0")
-    implementation("io.opentelemetry:opentelemetry-exporter-otlp:1.59.0")
+    implementation("io.opentelemetry:opentelemetry-exporter-otlp:1.60.1")
+    implementation("io.opentelemetry:opentelemetry-extension-kotlin:1.60.1")
     implementation("io.opentelemetry.instrumentation:opentelemetry-ktor-3.0:2.25.0-alpha")
 }
